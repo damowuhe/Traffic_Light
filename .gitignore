@@ -1,0 +1,21 @@
+# Quartus II generated folders
+db/
+incremental_db/
+output_files/
+simulation/
+
+# Quartus II generated files
+*.qws
+*.bak
+*.rpt
+*.summary
+*.smsg
+*.done
+*.pin
+*.sof
+*.pof
+*.jdi
+*.sld
+
+# Backup files
+*~
